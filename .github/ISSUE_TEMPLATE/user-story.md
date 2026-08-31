@@ -1,6 +1,6 @@
 ---
-name: User story
-about: Describe this issue template's purpose here.
+name: User Story
+about: This template defines a user story
 title: ''
 labels: ''
 assignees: ''
